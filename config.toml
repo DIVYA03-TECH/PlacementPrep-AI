@@ -1,0 +1,11 @@
+# Save this file as:  .streamlit/config.toml  (folder sits next to app.py)
+# It forces the light theme so inputs, labels and the sidebar are readable
+# even when the user's OS or browser is set to dark mode.
+
+[theme]
+base = "light"
+primaryColor = "#4F46E5"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+font = "sans serif"
